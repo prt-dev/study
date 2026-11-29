@@ -42,6 +42,7 @@ public class array {
         // provides ArrayList.
         ArrayList<Integer> numbers = new ArrayList<>();
 
+        System.out.println(numbers);
         numbers.add(10);
         numbers.add(20);
         numbers.add(30);
