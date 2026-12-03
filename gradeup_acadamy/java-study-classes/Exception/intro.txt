@@ -1,0 +1,22 @@
+An exception is an event that occurs during program execution and disrupts the normal flow of instructions.
+
+The exception interrupts the normal execution flow.
+
+We can handle exceptions using try and catch.
+
+Java exceptions are commonly divided into checked and unchecked exceptions.
+
+A. Checked exceptions are checked by the compiler.
+Examples:
+- IOException
+- SQLException
+- FileNotFoundException
+
+B. Unchecked exceptions are not required to be caught or declared by the compiler.
+They are subclasses of RuntimeException.
+Examples:
+- ArithmeticException
+- NullPointerException
+- ArrayIndexOutOfBoundsException
+- NumberFormatException
+

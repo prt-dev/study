@@ -1,0 +1,7 @@
+
+// ArrayList Dynamic ordered list
+// LinkedList Linked list implementation
+// HashSet Unique elements
+// TreeSet Unique sorted elements
+// HashMap Key-value storage
+// TreeMap Key-value entries sorted by keys
