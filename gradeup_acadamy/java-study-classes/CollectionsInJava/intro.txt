@@ -1,4 +1,5 @@
 
+Java provides the Collections Framework to work with groups of objects more conveniently.
 // ArrayList Dynamic ordered list
 // LinkedList Linked list implementation
 // HashSet Unique elements

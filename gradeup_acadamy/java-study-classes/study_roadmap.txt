@@ -1,0 +1,16 @@
+Day	        Topics
+Day 1	    Programming fundamentals, Java introduction, JDK, JRE, JVM, first program	✅
+Day 2	    Variables, data types, operators, typecasting, input/output	✅
+Day 3	    Conditions, loops, switch, break, continue, patterns	✅
+Day 4	    Methods, parameters, return values, arrays, strings	Partially covered
+Day 5	    OOP: classes, objects, constructors, inheritance, polymorphism, abstraction, encapsulation	✅
+Day 6	    Static, final, packages, collections, ArrayList, HashMap, exceptions	✅
+Day 7	    SQL, MySQL, database fundamentals, CRUD, joins	⏳
+Day 8	    JDBC, database connectivity, prepared statements	⏳
+Day 9	    HTML, CSS, JavaScript fundamentals	⏳
+Day 10	    Spring Boot, REST API, controllers, routing	⏳
+Day 11	    Spring Boot layers, JPA, Hibernate, MySQL integration	⏳
+Day 12	    DTOs, validation, exception handling, API best practices	⏳
+Day 13	    React, components, props, state, hooks	⏳
+Day 14	    React + Spring Boot integration, API calls, frontend/backend connection	⏳
+Day 15	    Fullstack Student Management System, Git, revision, deployment basics	⏳

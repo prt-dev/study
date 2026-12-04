@@ -49,6 +49,7 @@ class BankAccount {
     void deposit(double amount) {
 
         if (amount <= 0) {
+            // throw is used to explicitly throw an exception.
             // throw stops the further execution of the program
             // We use throw to enforce rules and validation.
             throw new IllegalArgumentException("Deposit must be positive");

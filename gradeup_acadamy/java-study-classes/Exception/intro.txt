@@ -20,3 +20,11 @@ Examples:
 - ArrayIndexOutOfBoundsException
 - NumberFormatException
 
+
+throw vs throws
+throw               	                        throws
+==============================================================================
+Actually throws an exception                	Declares possible exceptions
+Used inside method body                     	Used in method signature
+Throws an exception object                  	Lists exception types
+throw new ...                               	void read() throws IOException

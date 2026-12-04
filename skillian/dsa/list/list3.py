@@ -19,18 +19,13 @@ def reverseArr(arr=[3,5,7,9,2]):
 
 def moveZeros(arr = [3,0,5,7,0,5]):
     
-    left = 0
-    right = 0
+    position = 0
 
-    while(left < len(arr)):
-        if(arr[left] == 0):
-            arr[left], arr[right+1] = arr[right+1],arr[left]
-            right+=1
+    for i in range(len(arr)):
+        if(arr[i] != 0):
+            arr[i], arr[position] = arr[position],arr[i]
+            position+=1
         
-        left+=1
-        print(arr,left,right)
 
     return arr
-
-        # if(left < right):
             
